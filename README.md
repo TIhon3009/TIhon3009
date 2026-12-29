@@ -17,15 +17,6 @@ I enjoy exploring datasets, building predictive models, and transforming raw dat
 - 🔍 Looking for opportunities to apply my knowledge to real-world projects.
 
 ---
-
-### 🛠️ Technical Skills
-
-**Programming & Data Analysis**
-- Python
-- SQL
-- Pandas
-- NumPy
-
 ### 📐 Mathematics & Statistical Foundations
 
 **Mathematics**
@@ -50,6 +41,14 @@ I enjoy exploring datasets, building predictive models, and transforming raw dat
 - Optimization Algorithms
 - Time Series Analysis
 - Mathematical Simulation
+  
+### 🛠️ Technical Skills
+
+**Programming & Data Analysis**
+- Python
+- SQL
+- Pandas
+- NumPy
   
 **Machine Learning & AI**
 
