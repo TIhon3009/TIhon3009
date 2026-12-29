@@ -27,15 +27,19 @@ I enjoy exploring datasets, building predictive models, and transforming raw dat
 - NumPy
 
 **Machine Learning & AI**
-- Scikit-learn
-- Logistic Regression
-- Classification Algorithms
-- Deep Learning 
+**Machine Learning Techniques**
+**Deep Learning & Optimization**
+- Artificial Neural Networks (ANN)
+- Convolutional Neural Networks (CNN)
+- Recurrent Neural Networks (RNN)
+- Optimization Algorithms (PSO, GA, BWO)
 
 **Data Visualization**
 - Matplotlib
 - Seaborn
 - Excel
+- Streamlit
+- PowerPI
 
 **Tools & Technologies**
 - Git & GitHub
