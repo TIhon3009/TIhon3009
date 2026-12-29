@@ -27,7 +27,9 @@ I enjoy exploring datasets, building predictive models, and transforming raw dat
 - NumPy
 
 **Machine Learning & AI**
+
 **Machine Learning Techniques**
+
 **Deep Learning & Optimization**
 - Artificial Neural Networks (ANN)
 - Convolutional Neural Networks (CNN)
