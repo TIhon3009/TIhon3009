@@ -26,6 +26,31 @@ I enjoy exploring datasets, building predictive models, and transforming raw dat
 - Pandas
 - NumPy
 
+### 📐 Mathematics & Statistical Foundations
+
+**Mathematics**
+- Linear Algebra
+- Calculus
+- Discrete Mathematics
+- Mathematical Modeling
+- Differential Equations
+- Mathematical Optimization
+
+**Probability & Statistics**
+- Probability Theory
+- Descriptive Statistics
+- Inferential Statistics
+- Hypothesis Testing
+- Correlation Analysis
+- Regression Analysis
+- Statistical Modeling
+
+**Applied Mathematics**
+- Numerical Methods
+- Optimization Algorithms
+- Time Series Analysis
+- Mathematical Simulation
+  
 **Machine Learning & AI**
 
 **Machine Learning Techniques**
