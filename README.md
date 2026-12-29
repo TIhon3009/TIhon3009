@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm TIhon3009
+# Hi there! 👋 I'm PHAN TRAN HUU TAN
 
 ### 🎓 Data Science Student | Aspiring Data Scientist & Data Analyst
 
